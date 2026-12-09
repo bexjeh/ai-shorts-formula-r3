@@ -15,7 +15,7 @@ ENTRY_TEXT = (
     "Claims die next beat; rehook 8s/16s/24s. "
     "Captions: Montserrat lines bottom, wrong no red, WRONG yellow. "
     "Kling 2.1 30fps, ElevenLabs, CapCut, Resolve 19. "
-    "02:00/03:30/05:00 fail; sell fails; 'Double or nothing?' "
+    "2am/3:30am/5am fail; sell misfires; 'Double or nothing?' "
     "Agent 3-Me 2."
 )
 
